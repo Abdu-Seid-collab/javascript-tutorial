@@ -86,5 +86,25 @@ console.log(random);
 
 console.log('Hello World');
 
+const billAmount = 850;
+const tipAmount = billAmount * (15/100);
+const totalAmount = billAmount + tipAmount;
+// console.log(`billAmount + tipAmount`);
+// console.log(totalAmount.toFixed(2));
+console.log(`${totalAmount.toFixed(2)}`);
+
+
+let age = prompt()
+const ageInMonths = age*(12);
+console.log(ageInMonths);
+
+let year = prompt();
+const yearInDays = year * (360);
+console.log(`congra u have lived ${yearInDays} days in this dunya `);
+
+const userName ="  abebe kebede   "
+console.log(userName.trim().toUpperCase());
+console.log(userName.slice(0,7));
+
 
 
