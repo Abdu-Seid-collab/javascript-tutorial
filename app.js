@@ -69,15 +69,15 @@
 // console.log(userName.trim().toUpperCase());
 // console.log(userName.slice(0,7));
 
-const email2 = 'abdiseid2002@gmail.com';
-const email1 = 'abdu2022@gmail.com';
+// const email2 = 'abdiseid2002@gmail.com';
+// const email1 = 'abdu2022@gmail.com';
 
-const currEmail = email2
+// const currEmail = email2
 
-const toBeReplaced = currEmail.slice(1,currEmail.indexOf('@')-1)
-console.log(toBeReplaced);
+// const toBeReplaced = currEmail.slice(1,currEmail.indexOf('@')-1)
+// console.log(toBeReplaced);
 
-console.log(currEmail.replace(toBeReplaced,'*'.repeat(toBeReplaced.length)));
+// console.log(currEmail.replace(toBeReplaced,'*'.repeat(toBeReplaced.length)));
 
 // const random1 = Math.floor(Math.random (1 * 6)) ;
 const random =Math.floor( Math.random() *100) + 1
@@ -94,17 +94,49 @@ const totalAmount = billAmount + tipAmount;
 console.log(`${totalAmount.toFixed(2)}`);
 
 
-let age = prompt()
-const ageInMonths = age*(12);
-console.log(ageInMonths);
+// let age = prompt()
+// const ageInMonths = age*(12);
+// console.log(ageInMonths);
 
-let year = prompt();
-const yearInDays = year * (360);
-console.log(`congra u have lived ${yearInDays} days in this dunya `);
+// let year = prompt();
+// const yearInDays = year * (360);
+// console.log(`congra u have lived ${yearInDays} days in this dunya `);
 
 const userName ="  abebe kebede   "
 console.log(userName.trim().toUpperCase());
 console.log(userName.slice(0,7));
+
+
+// const yahoo1 = 'abdulkadir2002@gmail.com';
+// const yahoo2 ='fuadseid357@tahoo.com';
+
+// const currentAccoont = yahoo1;
+
+// const toBeReplaced = currentAccoont.slice(1,currentAccoont.indexOf('@')-1);
+// console.log(currentAccoont.replace(toBeReplaced,'*'.repeat(toBeReplaced.length)));
+// console.log(toBeReplaced);
+
+const email2 = 'abdiseid2002@gmail.com';
+const email1 = 'abdu2022@gmail.com';
+
+const currEmail = email2
+
+const toBeReplaced = currEmail.slice(1,currEmail.indexOf('@')-1)
+console.log(toBeReplaced);
+
+console.log(currEmail.replace(toBeReplaced,'*'.repeat(toBeReplaced.length)));
+
+
+const uuu =' abduseid226@gmail.com'.trim();
+const toChange = uuu.slice(1,uuu.indexOf('@')-1)
+console.log(uuu.replace(toChange,'*'.repeat(toChange.length)));
+console.log(uuu);
+
+
+const cbe ="1000717330776".trim();
+const secure =cbe.slice();
+// console.log(cbe.replace(secure,'*'.repeat(secure.length)));
+console.log(secure);
 
 
 
