@@ -37,7 +37,7 @@ const password =1234;
 
 userName ==='admin' && password === 1234 ? console.log('Welcome') : console.log('Wrong credentials');
 
-//3
+//Q3
 // let number =prompt();
 // number % 2 == 1 ? console.log('odd') : console.log('even');
 
