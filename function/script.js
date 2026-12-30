@@ -120,7 +120,7 @@
 
 //Q1 
 // function isEven(n) {
-//     return n % 2 === 0;
+//     return n % 2 === 0;   //or const isEven = n => n % 2 ? true : false;
 // }
 // console.log(isEven(8));
 
@@ -131,10 +131,11 @@
 
 //Q3
 // function mitGrade (score) {
+    
 //     if(score >= 90) return "Excelent"
-//     if(score >= 75) return "Very good"
-//     if(score >= 65) return "Good"
-//     if(score >= 56) return "Satisfactory"
+//     else if(score >= 75) return "Very good"
+//     else if(score >= 65) return "Good"
+//     else if(score >= 56) return "Satisfactory"
 //     return "Not yet competent"
 // }
 // console.log(mitGrade(86));
@@ -149,9 +150,14 @@
 // console.log(calculateTotal(100,2,10));
 
 //Q5
-function max(a, b, c){
-    if(a >= b && a >= c) return a
-    if(b >= a && b >= c) return b
-    return c
-}
-console.log(max(10, 5, 23));
+// function max(a, b, c){
+//     if(a >= b && a >= c) return a
+//     if(b >= a && b >= c) return b
+//     return c
+// }
+// console.log(max(10, 5, 23));
+//0r 
+// function max(a, b, c){
+//     let maximum = a;
+//     if(b > maximum)
+// }
